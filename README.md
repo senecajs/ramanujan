@@ -350,7 +350,7 @@ And the search functionality works again. Notice that you did not have
 to do any manual configuration to let the other services know about
 the new instance of the _search_ service. Notice also that the other
 services knew almost instantaneously about the the new instance of the
-_search_ service. That's becuase the SWIM algorithm propogated that
+_search_ service. That's because the SWIM algorithm propagated that
 information quickly and efficiently throughout the network. No need
 for 30 second timeouts to detect errors - SWIM works much more quickly
 as it has many observers (the other services) so can detect failure,
